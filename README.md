@@ -1,3 +1,7 @@
+Built a data-driven CRM system integrating customer segmentation, lead scoring, and churn analysis using SQL and Python.
+Implemented analytics dashboards and automation workflows to enhance customer engagement and optimize sales performance.
+
+
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
